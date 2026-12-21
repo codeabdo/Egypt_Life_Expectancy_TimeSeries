@@ -2,7 +2,7 @@
 
 Course project for Time Series Analysis at Helwan National University, December 2026. Sixty-five annual observations are analysed in R: descriptive statistics, moving averages and detrending, three trend models, stationarity testing, a 2025-2027 forecast, and back-tests against a naive benchmark.
 
-![Life expectancy at birth in Egypt, 1960 to 2024](figures/figure-01.png)
+![Life expectancy at birth in Egypt, 1960 to 2024, with the 2025-2027 forecast](preview.png)
 
 ## Data
 
@@ -45,6 +45,7 @@ All computations are in R with dplyr, ggplot2, tseries, forecast and lmtest.
 - `report/`: the full written report, with every table
 - `data/egypt_life_expectancy.csv`: the series
 - `figures/`: the ten figures from the report
+- `preview.png`: the chart above
 
 ## Tools
 
